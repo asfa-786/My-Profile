@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio | Professional</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <div class="background-circles">
+        <div class="circle c1"></div>
+        <div class="circle c2"></div>
+    </div>
+
+    <main class="glass-card">
+        <header>
+            <div class="profile-header">
+                <img src="" alt="Profile Picture" class="avatar">
+                <h1>Asfa perbin</h1>
+                <p class="tagline">Bachelor Of Science in Information Management  </p>
+            </div>
+        </header>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#academics">Academics</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <section id="about">
+            <h2><i class="icon">👤</i> About Me</h2>
+            <p>I am a passionate student currently exploring the world of web development. My goal is to build clean, functional, and user-friendly applications that solve real-world problems.</p>
+            
+            <div class="lists-container">
+                <div class="list-box">
+                    <h3>Subjects</h3>
+                    <ul>
+                        <li>Java</li>
+                        <li>web development</li>
+                        <li>Python</li>
+                    </ul>
+                </div>
+                <div class="list-box">
+                    <h3>Goals</h3>
+                    <ol>
+                        <li>Master React.js</li>
+                        <li>Cloud Computing</li>
+                        <!-- <li>Intern at a Tech Giant</li> -->
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="academics">
+            <h2><i class="icon">📊</i> Academic Marks</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Web Development</td><td>A</td></tr>
+                    <tr><td>Java</td><td>A</td></tr>
+                    <tr><td>Python</td><td>B+</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2><i class="icon">✉️</i> Get In Touch</h2>
+            <form id="contactForm">
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                </div>
+                <div class="input-group">
+                    <input type="text" id="class" placeholder="Your Class" required>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+            <p id="responseMsg"></p>
+        </section>
+
+        <footer>
+            <p>Connect with me on <a href="https://github.com/asfa-786" target="_blank">github~</a></p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
